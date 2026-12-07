@@ -6,12 +6,12 @@
 
 | Tệp | Nền tảng | Dung lượng |
 | --- | --- | --- |
-| ChamThi-0.4.0-Windows-x64.exe | Windows 10/11 64-bit; portable, mở trực tiếp | 110,6 MB |
-| ChamThi-0.4.0-Android.apk | Android 7 trở lên; Android System WebView 105 trở lên | 4,0 MB |
+| ChamThi-0.5.0-Windows-x64.exe | Windows 10/11 64-bit; portable, mở trực tiếp | 110,6 MB |
+| ChamThi-0.5.0-Android.apk | Android 7 trở lên; Android System WebView 105 trở lên | 4,0 MB |
 
-Bản **0.4.0** thêm **Nhập danh sách từ Word** cho Giám sát: chọn `.docx`, kiểm tra danh sách/ngày/đơn vị/bài kiểm tra, rồi xác nhận tạo hồ sơ và bia trống cho từng dòng được chọn. Admin cần chọn chế độ **Người giám sát khai**. Không cần tạo tài khoản thí sinh từ danh sách.
+Bản **0.5.0** có **Quản lý danh sách** cho Giám sát: tạo/sửa, thêm hoặc xóa người, chuyển/tách, nhập Word nối thêm hoặc thay thế bằng danh sách mới, lưu trữ/khôi phục và xóa có xác nhận. Báo cáo Giám khảo có xếp loại hành chính theo tổng điểm đã lưu. Admin cần chọn chế độ **Người giám sát khai**. Không cần tạo tài khoản thí sinh từ danh sách.
 
-Tệp được đọc ngay trên thiết bị; chỉ các trường đã xác nhận mới gửi lên máy chủ. Hỗ trợ tối đa 200 người và 5 MiB mỗi tệp. Người dùng bản 0.3.0 cần tải bản 0.4.0 để có nút nhập Word trong ứng dụng; APK mới dùng cùng chữ ký với bản cũ.
+Tệp Word được đọc ngay trên thiết bị; chỉ các trường đã xác nhận mới gửi lên máy chủ. Hỗ trợ tối đa 200 người và 5 MiB mỗi tệp nhập. Có xuất báo cáo Word/Excel; báo cáo không phải bản sao khôi phục toàn bộ dấu đã ghi, nên dùng Lưu trữ để giữ dữ liệu. Người dùng bản cũ cần tải bản 0.5.0 để có các nút mới; APK dùng cùng chữ ký. Đóng EXE cũ trước khi mở bản mới.
 
 Không cần tài khoản GitHub để tải. Cần Internet và tài khoản do quản trị viên cấp để sử dụng; dữ liệu được đồng bộ qua máy chủ. Cập nhật dữ liệu không tự cập nhật bộ cài.
 
