@@ -6,17 +6,17 @@
 
 | Tệp | Nền tảng | Dung lượng |
 | --- | --- | --- |
-| ChamThi-0.6.0-Windows-x64.exe | Windows 10/11 64-bit; portable, mở trực tiếp | 110,6 MB |
-| ChamThi-0.6.0-Android.apk | Android 7 trở lên; Android System WebView 105 trở lên | 4,0 MB |
+| ChamThi-0.7.0-Windows-x64.exe | Windows 10/11 64-bit, mở trực tiếp | 110,6 MB |
+| ChamThi-0.7.0-Android.apk | Android 7 trở lên, Android System WebView 105 trở lên | 4,0 MB |
 
-Bản **0.6.0** thêm thống kê kết quả cuộc thi theo mẫu Java, trong phần Giám khảo và PDF/Word/Excel: hướng phân bố, bán kính nhóm vị trí và mức độ chụm theo từng bia. Áp dụng khi đủ3tọa độ đã lưu; kết quả centimet là **ước tính theo sơ đồ, chưa hiệu chuẩn thực tế**, không thay đổi tổng điểm/xếp loại theo điểm.
+Bản **0.7.0** tự đồng bộ từng dấu của Giám sát đến Giám khảo. Khi đủ lượt, ứng dụng chuyển bia và mở người tiếp theo. Chọn lại tên nếu cần sửa. Thí sinh tự khai vẫn gửi Giám khảo xác nhận.
 
-Giữ đầy đủ **Quản lý danh sách** cho Giám sát: tạo/sửa, thêm hoặc xóa người, chuyển/tách, nhập Word nối thêm hoặc thay thế bằng danh sách mới, lưu trữ/khôi phục và xóa có xác nhận. Admin chọn chế độ **Người giám sát khai**. Không cần tạo tài khoản thí sinh từ danh sách.
+Giám sát mở **Nhập danh sách từ Word hoặc Excel**, chọn **Tải mẫu Excel**, điền cột A–F từ dòng 3 rồi chọn tệp để xem trước. Mỗi người có thể thuộc một đơn vị riêng. Điểm trong tệp nhập được bỏ qua.
 
-Tệp Word được đọc ngay trên thiết bị; chỉ các trường đã xác nhận mới gửi lên máy chủ. Hỗ trợ tối đa 200 người và 5 MiB mỗi tệp nhập. Word/Excel là báo cáo, không phải bản sao khôi phục toàn bộ dấu đã ghi; dùng Lưu trữ để giữ dữ liệu. Cần tải0.6.0 để có hiển thị mới trong app; APK dùng cùng chữ ký. Đóng EXE cũ trước khi mở bản mới.
+Phiếu cá nhân chỉ có bia đã đánh dấu, họ tên và đơn vị. Bản tổng hợp cho Giám khảo có các cột điểm từng lượt, xếp loại và đánh giá. Kích thước trên sơ đồ là ước lượng, chưa hiệu chuẩn thực tế. Dùng **Lưu trữ** khi muốn giữ lại toàn bộ hồ sơ.
 
-Không cần tài khoản GitHub để tải. Cần Internet và tài khoản do quản trị viên cấp để sử dụng; dữ liệu được đồng bộ qua máy chủ. Cập nhật dữ liệu không tự cập nhật bộ cài.
+Không cần tài khoản GitHub để tải. Hãy cập nhật cả hai thiết bị. Đóng EXE cũ trước khi mở bản mới. APK có thể cài lên bản trước. Cần kết nối Internet và tài khoản do quản trị viên cấp. Khi mất mạng, giữ ứng dụng mở đến khi thấy **Đã đồng bộ**.
 
-EXE chưa có chữ ký số Windows. APK đã ký bằng khóa riêng của dự án; chưa kiểm thử trên điện thoại Android thật. Có thể đối chiếu SHA256 bằng tệp SHA256SUMS.txt đi kèm mỗi bản phát hành.
+EXE chưa có chữ ký số Windows. APK đã ký bằng khóa riêng của dự án và chưa kiểm thử trên điện thoại Android thật. Có thể đối chiếu SHA256 bằng tệp SHA256SUMS.txt đi kèm mỗi bản phát hành.
 
 Kho này chỉ phân phối bộ cài và hướng dẫn sử dụng. Mã nguồn được quản lý riêng.
