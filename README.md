@@ -6,17 +6,14 @@
 
 | Tệp | Nền tảng | Dung lượng |
 | --- | --- | --- |
-| ChamThi-0.7.0-Windows-x64.exe | Windows 10/11 64-bit, mở trực tiếp | 110,6 MB |
-| ChamThi-0.7.0-Android.apk | Android 7 trở lên, Android System WebView 105 trở lên | 4,0 MB |
+| ChamThi-0.8.0-Windows-x64.exe | Windows 10/11 64-bit, mở trực tiếp | 110,6 MB |
+| ChamThi-0.8.0-Android.apk | Android 7 trở lên, Android System WebView 105 trở lên | 4,0 MB |
 
-Bản **0.7.0** tự đồng bộ từng dấu của Giám sát đến Giám khảo. Khi đủ lượt, ứng dụng chuyển bia và mở người tiếp theo. Chọn lại tên nếu cần sửa. Thí sinh tự khai vẫn gửi Giám khảo xác nhận.
+## Chấm thi 0.8.0
 
-Giám sát mở **Nhập danh sách từ Word hoặc Excel**, chọn **Tải mẫu Excel**, điền cột A–F từ dòng 3 rồi chọn tệp để xem trước. Mỗi người có thể thuộc một đơn vị riêng. Điểm trong tệp nhập được bỏ qua.
+- Đơn vị có thể đăng ký cặp Giám khảo và Giám sát hoặc liên kết hai tài khoản sẵn có bằng mã riêng.
+- Giám khảo lập đợt từ Excel, theo dõi kết quả và xuất bản sao đã điền đúng dòng. Giữ lại tệp gốc để chọn lại khi đổi thiết bị hoặc đăng nhập lại.
+- Giám sát nhận danh sách, đánh dấu và sửa vị trí trên điện thoại. Các lượt được đồng bộ qua Internet.
+- Thống kê theo đợt và đơn vị, đồng thời cập nhật các mức xếp loại.
 
-Phiếu cá nhân chỉ có bia đã đánh dấu, họ tên và đơn vị. Bản tổng hợp cho Giám khảo có các cột điểm từng lượt, xếp loại và đánh giá. Kích thước trên sơ đồ là ước lượng, chưa hiệu chuẩn thực tế. Dùng **Lưu trữ** khi muốn giữ lại toàn bộ hồ sơ.
-
-Không cần tài khoản GitHub để tải. Hãy cập nhật cả hai thiết bị. Đóng EXE cũ trước khi mở bản mới. APK có thể cài lên bản trước. Cần kết nối Internet và tài khoản do quản trị viên cấp. Khi mất mạng, giữ ứng dụng mở đến khi thấy **Đã đồng bộ**.
-
-EXE chưa có chữ ký số Windows. APK đã ký bằng khóa riêng của dự án và chưa kiểm thử trên điện thoại Android thật. Có thể đối chiếu SHA256 bằng tệp SHA256SUMS.txt đi kèm mỗi bản phát hành.
-
-Kho này chỉ phân phối bộ cài và hướng dẫn sử dụng. Mã nguồn được quản lý riêng.
+**Cần cập nhật cả hai thiết bị.** Đóng bản cũ trước khi mở tệp EXE. Có thể cài APK mới lên bản trước. Windows chưa có chữ ký số. Android đã ký bằng khóa của dự án, chưa thử trên điện thoại thật. Tệp SHA256SUMS.txt đi kèm dùng đối chiếu bản tải.
