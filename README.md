@@ -6,14 +6,13 @@
 
 | Tệp | Nền tảng | Dung lượng |
 | --- | --- | --- |
-| ChamThi-0.8.0-Windows-x64.exe | Windows 10/11 64-bit, mở trực tiếp | 110,6 MB |
-| ChamThi-0.8.0-Android.apk | Android 7 trở lên, Android System WebView 105 trở lên | 4,0 MB |
+| ChamThi-0.8.1-Windows-x64.exe | Windows 10/11 64-bit, mở trực tiếp | 110,6 MB |
+| ChamThi-0.8.1-Android.apk | Android 7 trở lên, Android System WebView 105 trở lên | 4,0 MB |
 
-## Chấm thi 0.8.0
+## Chấm thi 0.8.1
 
-- Đơn vị có thể đăng ký cặp Giám khảo và Giám sát hoặc liên kết hai tài khoản sẵn có bằng mã riêng.
-- Giám khảo lập đợt từ Excel, theo dõi kết quả và xuất bản sao đã điền đúng dòng. Giữ lại tệp gốc để chọn lại khi đổi thiết bị hoặc đăng nhập lại.
-- Giám sát nhận danh sách, đánh dấu và sửa vị trí trên điện thoại. Các lượt được đồng bộ qua Internet.
-- Thống kê theo đợt và đơn vị, đồng thời cập nhật các mức xếp loại.
+- Mẫu Excel cho hai bài ngoài AK dùng tám cột A–H. Ghi danh sách từ dòng 2. Tệp xuất có kết quả ở cột G và nội dung đánh giá theo từng bài ở cột H. Ứng dụng vẫn đọc được mẫu cũ.
+- Giám khảo nhập thời gian và tích các tiêu chí trên phiếu. Ứng dụng tự hiển thị xếp loại trước khi lưu. Phiếu đã lưu được tính lại theo quy định mới khi xem hoặc xuất.
+- Cập nhật hai mức đánh giá độ chụm và thống kê đơn vị cho cả hai thứ tự ghi mã từ cấp lớn đến nhỏ hoặc ngược lại.
 
-**Cần cập nhật cả hai thiết bị.** Đóng bản cũ trước khi mở tệp EXE. Có thể cài APK mới lên bản trước. Windows chưa có chữ ký số. Android đã ký bằng khóa của dự án, chưa thử trên điện thoại thật. Tệp SHA256SUMS.txt đi kèm dùng đối chiếu bản tải.
+**Cập nhật cả hai thiết bị** để có giao diện và mẫu mới. Giữ tệp Excel gốc để xuất lại khi đổi máy. Đóng bản Windows cũ trước khi mở EXE mới. Có thể cài trực tiếp APK mới lên bản trước. Windows chưa ký số. Android đã ký bằng khóa của dự án và chưa thử trên điện thoại thật. Dùng SHA256SUMS.txt để đối chiếu tệp tải.
